@@ -423,7 +423,7 @@ with tab2:
     st.markdown("#### Matrices de confusión")
 
     st.image(
-        str(BASE / "images" / "07_matrices_confusion.png")
+        str(BASE / "images" / "06_comparacion_modelos.png")
     )
 
     c1, c2 = st.columns(2)
