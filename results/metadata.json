@@ -1,0 +1,64 @@
+{
+    "modelo_seleccionado": "Random Forest",
+    "variables_predictoras": [
+        "Age",
+        "Number of Dependents",
+        "Number of Referrals",
+        "Tenure in Months",
+        "Monthly Charge",
+        "Additional Services",
+        "Offer",
+        "Phone Service",
+        "Internet Type",
+        "Premium Tech Support",
+        "Contract",
+        "Paperless Billing",
+        "Payment Method"
+    ],
+    "categorias": {
+        "Offer": [
+            "No Offer Recorded",
+            "Offer A",
+            "Offer B",
+            "Offer C",
+            "Offer D",
+            "Offer E"
+        ],
+        "Phone Service": [
+            "No",
+            "Yes"
+        ],
+        "Internet Type": [
+            "Cable",
+            "DSL",
+            "Fiber Optic",
+            "No Internet"
+        ],
+        "Premium Tech Support": [
+            "No",
+            "Yes"
+        ],
+        "Contract": [
+            "Month-to-Month",
+            "One Year",
+            "Two Year"
+        ],
+        "Paperless Billing": [
+            "No",
+            "Yes"
+        ],
+        "Payment Method": [
+            "Bank Withdrawal",
+            "Credit Card",
+            "Mailed Check"
+        ]
+    },
+    "versiones": {
+        "python": "3.13.18",
+        "scikit-learn": "1.6.1",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "scipy": "1.16.3",
+        "joblib": "1.6.0"
+    }
+}

@@ -1,0 +1,4 @@
+Modelo,Retenidos correctos (VN),Falsas alertas (FP),Abandonos no detectados (FN),Abandonos detectados (VP)
+Regresión Logística,787,248,57,317
+Random Forest,846,189,71,303
+Red Neuronal MLP,940,95,153,221
